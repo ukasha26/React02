@@ -1,0 +1,30 @@
+body {
+    background-color: #f4f7f6;
+}
+
+.id-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.id-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-header-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.avatar-img {
+    width: 90px;
+    height: 90px;
+    background-color: #e9ecef;
+    padding: 5px;
+}
